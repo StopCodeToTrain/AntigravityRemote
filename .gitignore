@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+keystore/
+keystore.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+app/src/main/jniLibs/
+app/src/main/assets/mihomo/

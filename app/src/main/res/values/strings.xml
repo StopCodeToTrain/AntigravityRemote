@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Antigravity Remote</string>
+    <string name="loading">正在加载…</string>
+    <string name="menu_more">打开哈基米控制面板</string>
+    <string name="menu_open_chrome">在 Chrome 中打开</string>
+    <string name="menu_home">返回 Antigravity 主页</string>
+    <string name="menu_reload">刷新页面</string>
+    <string name="menu_pull_refresh_on">下拉刷新已开启</string>
+    <string name="menu_pull_refresh_off">下拉刷新已关闭</string>
+    <string name="menu_clear_cache">清除缓存并重载</string>
+    <string name="press_back_again">再按一次返回键退出</string>
+    <string name="auth_banner_text">遇到 Google 登录限制？</string>
+    <string name="auth_banner_action">在 Chrome 中打开</string>
+    <string name="auth_banner_dismiss">关闭提示</string>
+    <string name="error_title">连接暂时中断了</string>
+    <string name="error_retry">重新连接</string>
+    <string name="error_open_chrome">在 Chrome 中打开</string>
+    <string name="download_started">开始下载：%1$s</string>
+    <string name="download_complete">下载完成：%1$s</string>
+    <string name="download_failed">下载失败：%1$s</string>
+    <string name="storage_permission_required">需要存储权限以保存下载文件</string>
+    <string name="no_browser_found">未找到可用的浏览器</string>
+    <string name="no_file_app_found">未找到可用的文件选择器</string>
+
+    <string name="splash_badge">✦ GEMINI HAKIMI EDITION ✦</string>
+    <string name="splash_phase_1">哈基米正在唤醒远端引擎</string>
+    <string name="splash_phase_2">正在建立安全连接</string>
+    <string name="splash_phase_3">正在同步你的工作区</string>
+    <string name="sheet_status_connected">已连接</string>
+    <string name="sheet_status_loading">连接中…</string>
+    <string name="sheet_tile_chrome">Chrome 打开</string>
+    <string name="sheet_tile_home">返回主页</string>
+    <string name="sheet_tile_reload">刷新页面</string>
+    <string name="sheet_tile_cache">清理缓存</string>
+    <string name="sheet_pull_title">下拉刷新页面</string>
+    <string name="sheet_pull_subtitle">仅在顶部触发，不干扰会话上翻</string>
+    <string name="sheet_footer">Antigravity Remote v1.2.0 · 长按拖动悬浮球可调位置</string>
+    <string name="switch_on">已开启</string>
+    <string name="switch_off">已关闭</string>
+    <string name="cache_cleared">已清理缓存并重新加载</string>
+
+    <string name="lang_title">界面语言</string>
+    <string name="lang_subtitle">切换应用与网页语言</string>
+    <string name="lang_system">跟随系统</string>
+    <string name="lang_zh">简体中文</string>
+    <string name="lang_en">English</string>
+    <string name="lang_switched_system">语言已设为跟随系统</string>
+    <string name="lang_switched_zh">已切换为简体中文</string>
+    <string name="lang_switched_en">Switched to English</string>
+    <string name="web_translate_title">网页界面自动汉化</string>
+    <string name="web_translate_subtitle">翻译远端英文界面，保留代码与模型名原样</string>
+    <string name="web_translate_on">已开启网页界面汉化</string>
+    <string name="web_translate_off">已关闭网页汉化，恢复原文</string>
+
+    <string name="splash_phase_proxy">哈基米正在启动内置代理</string>
+    <string name="proxy_card_title">内置代理 (Clash / Mihomo)</string>
+    <string name="proxy_status_unconfigured">未导入配置 · 仅直连</string>
+    <string name="proxy_status_starting">正在启动内置代理…</string>
+    <string name="proxy_status_running">运行中 · %1$s</string>
+    <string name="proxy_status_running_port">运行中 · 端口 %1$d</string>
+    <string name="proxy_status_paused">已暂停</string>
+    <string name="proxy_btn_nodes">节点与测速</string>
+    <string name="proxy_btn_config">配置 / 订阅</string>
+    <string name="proxy_need_config_first">请先导入 Clash YAML 或订阅链接</string>
+    <string name="proxy_need_running_first">请先开启内置代理</string>
+    <string name="proxy_started_toast">内置代理已启动（%1$s）</string>
+    <string name="proxy_stopped_toast">内置代理已暂停</string>
+    <string name="proxy_start_failed">代理启动失败：%1$s</string>
+
+    <string name="proxy_config_title">内置代理配置</string>
+    <string name="proxy_config_subtitle">Clash / Mihomo YAML 订阅与导入</string>
+    <string name="proxy_sub_label">订阅链接 (Clash YAML URL)</string>
+    <string name="proxy_sub_hint">https://example.com/subscribe?token=...</string>
+    <string name="proxy_btn_fetch_sub">拉取 / 更新订阅并启动</string>
+    <string name="proxy_btn_fetching">正在拉取订阅…</string>
+    <string name="proxy_btn_import_file">导入本地 .yaml 配置文件</string>
+    <string name="proxy_yaml_label">或直接粘贴 Clash YAML 配置</string>
+    <string name="proxy_yaml_hint">proxies:\n  - name: ...</string>
+    <string name="proxy_btn_save_yaml">保存 YAML 并启动</string>
+    <string name="proxy_autostart_title">启动应用时自动开启代理</string>
+    <string name="proxy_autostart_subtitle">冷启动时在加载动画内静默拉起</string>
+    <string name="proxy_config_saved">配置已保存并启动成功</string>
+    <string name="proxy_config_saved_summary">已保存本地配置（%1$d KB），重新粘贴或拉取订阅将覆盖现有配置</string>
+
+    <string name="proxy_nodes_title">选择代理节点</string>
+    <string name="proxy_nodes_subtitle">点击节点即时切换，仅作用于本应用</string>
+    <string name="proxy_btn_test_delay">测速</string>
+    <string name="proxy_testing_delay">测速中…</string>
+    <string name="proxy_delay_timeout">超时</string>
+    <string name="proxy_node_current">当前</string>
+    <string name="proxy_no_groups">暂无可用策略组</string>
+    <string name="proxy_node_switched">已切换节点：%1$s</string>
+
+    <string name="scale_title">网页显示缩放</string>
+    <string name="scale_subtitle">适配平板大屏或高分屏阅读比例</string>
+    <string name="scale_changed">已调整网页缩放为 %1$d%%</string>
+</resources>
